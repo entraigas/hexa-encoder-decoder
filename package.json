@@ -1,0 +1,25 @@
+{
+    "name": "hexa-encoder-decoder",
+    "type": "module",
+    "version": "0.1",
+    "description": "Javascript functions useful to encode-decode hexadecimal",
+    "main": "src/encoder-decoder.ts",
+    "scripts": {
+        "build": "tsc",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/entraigas/hexa-encoder-decoder.git"
+    },
+    "keywords": [
+        "hexa-encoder-decoder",
+        "hexadecimal encoder decoder"
+    ],
+    "author": "Marcelo Entraigas",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/entraigas/hexa-encoder-decoder/issues"
+    },
+    "homepage": "https://github.com/entraigas/hexa-encoder-decoder#readme"
+}
